@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  /* This ensures the specific Figma green is available */
+  --color-brand-green: #22c55e; 
+}
+
+@layer base {
+  body {
+    background-color: #060706; /* Darkest Forest */
+    color: white;
+    font-family: 'Inter', sans-serif; /* Use Inter for that clean Figma look */
+    overflow-x: hidden;
+  }
+}
+
+/* Figma Glassmorphism Utility */
+.figma-glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
